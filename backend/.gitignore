@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+env/
+
+# SQLite database (deployed version gets its own)
+# db.sqlite3
+
+# Media uploads
+media/
+
+# Static files collected
+staticfiles/
+
+# IDE files
+.vscode/
+.idea/
+
+# Environment variables
+.env

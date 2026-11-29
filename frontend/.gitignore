@@ -1,0 +1,5 @@
+# Ignore these for Git / deployment
+node_modules
+dist
+.env.local
+.env
