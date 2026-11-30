@@ -11,7 +11,7 @@ IS_PRODUCTION = os.environ.get('RENDER', '') == 'true'
 
 SECRET_KEY = os.environ.get('DJANGO_SECRET_KEY', 'django-insecure-p3=-tuw-v2bfxjb%v(ts)k3q)!0$k4vjjk87=+*_5ztzlzin31')
 
-DEBUG = not IS_PRODUCTION
+DEBUG = os.environ.get('DJANGO_DEBUG', '') == 'true' or not IS_PRODUCTION
 
 # In production, set ALLOWED_HOSTS via env var; locally allow everything
 ALLOWED_HOSTS = []
